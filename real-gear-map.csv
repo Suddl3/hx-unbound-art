@@ -1,0 +1,423 @@
+render,category,product,real_gear,floor_real_names,hx_models,art
+bass_agua51,amp,aguilar_db751,Aguilar DB 751 bass head,Aguilar DB51,Agua 51,new
+bass_aguasledge,amp,aguilar_th500,Aguilar Tone Hammer 500 bass head,Aguilar Hammer,Agua Sledge,new
+bass_busyone_ch1,amp,pearce_bc1,Pearce BC-1 bass preamp (rack),Pearce BC-1 Ch1,Busy One Ch1,new
+bass_busyone_ch2,amp,pearce_bc1,Pearce BC-1 bass preamp (rack),Pearce BC-1 Ch2,Busy One Ch2,new
+bass_busyone_jump,amp,pearce_bc1,Pearce BC-1 bass preamp (rack),Pearce BC-1 Jump,Busy One Jump,new
+bass_cali400_ch1,amp,mesa_bass400,Mesa/Boogie Bass 400+ head,Mesa 400+ Ch1,Cali 400 Ch1,new
+bass_cali400_ch2,amp,mesa_bass400,Mesa/Boogie Bass 400+ head,Mesa 400+ Ch2,Cali 400 Ch2,new
+bass_calibass,amp,mesa_m9,Mesa/Boogie M9 Carbine bass head,Mesa M9 Carbine,Cali Bass,new
+bass_delsol,amp,sunn_coliseum,Sunn Coliseum 300 bass head,Sunn Coliseum,Del Sol 300,new
+bass_dripman,amp,fender_bassman_silver,Fender Bassman 100 silverface head,Bassman Silver,US Dripman Norm; US Dripman Nrm,new
+bass_gcougar,amp,gk_800rb,Gallien-Krueger 800RB bass head,GK 800RB,G Cougar 800,new
+bass_mandarin200,amp,orange_ad200,Orange AD200B bass head,Orange AD200,Mandarin Bass200,new
+bass_svbeast_brt,amp,ampeg_svt,Ampeg SVT head (blue-line),,Ampeg SVT Brt,new
+bass_svbeast_nrm,amp,ampeg_svt,Ampeg SVT head (blue-line),,Ampeg SVT Nrm,new
+bass_svt4pro,amp,ampeg_svt4pro,Ampeg SVT-4 PRO bass head (rack),,Ampeg SVT-4 PRO,new
+bass_tuckngo,amp,ampeg_b15,Ampeg B-15N Portaflex,,Ampeg B-15NF,new
+bass_woodyblue,amp,acoustic_360,Acoustic 360 bass amp,Acoustic 360,Woody Blue,new
+gtr_meteor,amp,engl_fireball,ENGL Fireball 100 head,ENGL Fireball,ANGL Meteor,new
+gtr_archetype_clean,amp,prs_archon,PRS Archon 100 head,PRS Archon Cln,Archetype Clean,new
+gtr_archetype_lead,amp,prs_archon,PRS Archon 100 head,PRS Archon Lead,Archetype Lead,new
+gtr_benzin_lead,amp,diezel_vh4,Diezel VH4 head,Diezel VH4 Lead,Das Benzin Lead,new
+gtr_benzin_mega,amp,diezel_vh4,Diezel VH4 head,Diezel VH4 Mega,Das Benzin Mega,new
+gtr_blueslitigator,amp,,,,Line 6 Litigator,keep current
+gtr_brit2203,amp,marshall_jcm800_2203,Marshall JCM800 2203 head,Marshall JCM800,Brit 2203,new
+gtr_brit2204,amp,marshall_jcm800_2204,Marshall JCM800 2204 head,JCM800 2204 50W,Brit 2204,new
+gtr_britj45_brt,amp,marshall_jtm45,Marshall JTM45 head,Marshall JTM45 B,Brit J45 Brt,new
+gtr_britj45_nrm,amp,marshall_jtm45,Marshall JTM45 head,Marshall JTM45 N,Brit J45 Nrm,new
+gtr_britp75_brt,amp,park_75,Park 75 head,Park 75 Brt,Brit P75 Brt,new
+gtr_britp75_nrm,amp,park_75,Park 75 head,Park 75 Nrm,Brit P75 Nrm,new
+gtr_britplexi_brt,amp,marshall_plexi,"Marshall Super Lead 1959 ""Plexi"" head",Plexi SL100 Brt,Brit Plexi Brt,new
+gtr_britplexi_jump,amp,marshall_plexi,"Marshall Super Lead 1959 ""Plexi"" head",Plexi SL100 Jump,Brit Plexi Jump,new
+gtr_britplexi_nrm,amp,marshall_plexi,"Marshall Super Lead 1959 ""Plexi"" head",Plexi SL100 Nrm,Brit Plexi Nrm,new
+gtr_brittrem_brt,amp,marshall_jtm50,Marshall JTM50 head,Marshall JTM50 B,Brit Trem Brt,new
+gtr_brittrem_jump,amp,marshall_jtm50,Marshall JTM50 head,Marshall JTM50 J,Brit Trem Jump,new
+gtr_brittrem_nrm,amp,marshall_jtm50,Marshall JTM50 head,Marshall JTM50 N,Brit Trem Nrm,new
+gtr_caliiv_lead,amp,mesa_mk4,Mesa/Boogie Mark IV head,Mesa Mk IV Lead,Cali IV Lead,new
+gtr_caliiv_r1,amp,mesa_mk4,Mesa/Boogie Mark IV head,Mesa Mk IV Rhy1,Cali IV Rhythm 1,new
+gtr_caliiv_r2,amp,mesa_mk4,Mesa/Boogie Mark IV head,Mesa Mk IV Rhy2,Cali IV Rhythm 2,new
+gtr_calirectifire,amp,mesa_recto,Mesa/Boogie Dual Rectifier head,Mesa Dual Recto,Cali Rectifire,new
+gtr_calitexas1,amp,mesa_lonestar,Mesa/Boogie Lone Star combo,Mesa LoneStar 1,Cali Texas Ch 1,new
+gtr_calitexas2,amp,mesa_lonestar,Mesa/Boogie Lone Star combo,Mesa LoneStar 2,Cali Texas Ch 2,new
+gtr_cartographer,amp,benadrian_carto,Ben Adrian Cartographer head,Ben Adrian Carto,Cartographer,new
+gtr_derailedingrid,amp,trainwreck_express,Trainwreck Express head,Trainwreck Exp,Derailed Ingrid,new
+gtr_dividedduo,amp,div13_jrt,Divided by 13 JRT 9/15 head,Div13 JRT 9/15,Divided Duo,new
+gtr_doom,amp,,,,Line 6 Doom,keep current
+gtr_evpanama_blue,amp,evh_5150iii,EVH 5150III 100W head,EVH 5150III Blu,EV Panama Blue,new
+gtr_evpanama_red,amp,evh_5150iii,EVH 5150III 100W head,EVH 5150III Red,EV Panama Red,new
+gtr_elektrik,amp,,,,Line 6 Elektrik,keep current
+gtr_elmsley,amp,,,,Line 6 Elmsley,keep current
+gtr_epic,amp,,,,Line 6 Epic,keep current
+gtr_essexa15,amp,vox_ac15,Vox AC15 combo,Vox AC15,Essex A15,new
+gtr_essexa30,amp,vox_ac30_tb,Vox AC30 Top Boost combo,Vox AC30 TopBst,Essex A30,new
+gtr_fatality,amp,,,,Line 6 Fatality,keep current
+gtr_fawn_brt,amp,vox_ac30_fawn,Vox AC30 fawn (1960) combo,Vox AC30 Fawn B,A30 Fawn Brt,new
+gtr_fawn_nrm,amp,vox_ac30_fawn,Vox AC30 fawn (1960) combo,Vox AC30 Fawn N,A30 Fawn Nrm,new
+gtr_fullerton,amp,fender_5c3,Fender Deluxe 5C3 tweed combo,Fender 5C3 Brt; Fender 5C3 Jump; Fender 5C3 Nrm,Fullerton Brt; Fullerton Jump; Fullerton Nrm,new
+gtr_germanextra_blue,amp,bogner_ecstasy,Bogner Ecstasy 101B head,Ecstasy 101B Blu,German Xtra Blue,new
+gtr_germanextra_red,amp,bogner_ecstasy,Bogner Ecstasy 101B head,Ecstasy 101B Red,German Xtra Red,new
+gtr_mahadeva,amp,bogner_shiva,Bogner Shiva head,Bogner Shiva,German Mahadeva,new
+gtr_ubersonic,amp,bogner_uberschall,Bogner Uberschall head,Bogner Uberschl,German Ubersonic,new
+gtr_grammatico,amp,grammatico_lg,Grammatico LaGrange combo,Grammatico LG B; Grammatico LG J; Grammatico LG N,GrammaticoLG Brt; GrammaticoLG Jump; GrammaticoLG Nrm,new
+gtr_grammaticogsg,amp,grammatico_gsg,Grammatico GSG combo,,Grammatico GSG,new
+gtr_interstatezed,amp,drz_route66,Dr. Z Route 66 head,Dr Z Route 66,Interstate Zed,new
+gtr_jazzrivet,amp,roland_jc120,Roland JC-120 Jazz Chorus combo,Roland JC-120,Jazz Rivet 120,new
+gtr_badonk,amp,,,,Line 6 Badonk,keep current
+gtr_2204mod,amp,,,,Line 6 2204 Mod,keep current
+gtr_aristocrat,amp,,,,Line 6 Aristocrat,keep current
+gtr_carillon,amp,,,,Line 6 Carillon,keep current
+gtr_clarity,amp,,,,Line 6 Clarity; NAM A2 Lite ; NAM A2 Lite  ; NAM A2 Lite   ; NAM A2 Lite    ; NAM A2 Lite     ; NAM A2 Lite      ; NAM A2 Lite       ; NAM A2 Lite        ; NAM A2 Lite         ; NAM A2 Lite          ; NAM A2 Lite           ; NAM A2 Lite            ; NAM A2 Lite             ; NAM A2 Lite              ; NAM A2 Lite               ,keep current
+gtr_kinetic,amp,,,,Line 6 Kinetic,keep current
+gtr_oblivion,amp,,,,Line 6 Oblivion,keep current
+gtr_voltage,amp,,,,Line 6 Voltage,keep current
+gtr_mailorder,amp,silvertone_1484,Silvertone 1484 Twin Twelve head,Silvertone 1484,Mail Order Twin,new
+gtr_mandarin_or80,amp,orange_or80,Orange OR80 head (1970s),Orange OR80,Mandarin 80,new
+gtr_mandarin_rocker,amp,orange_rockerverb,Orange Rockerverb 100 head,Orange Rockrvb,Mandarin Rocker,new
+gtr_matchstick_ch1,amp,matchless_dc30,Matchless DC-30 combo,Matchless DC30 1,Matchstick Ch1,new
+gtr_matchstick_ch2,amp,matchless_dc30,Matchless DC-30 combo,Matchless DC30 2,Matchstick Ch2,new
+gtr_matchstick_jump,amp,matchless_dc30,Matchless DC-30 combo,Matchless DC30 J,Matchstick Jump,new
+gtr_moon,amp,sunn_modelt,Sunn Model T head,Sunn Model T Brt; Sunn Model T Jmp; Sunn Model T Nrm,Moo)))n Brt; Moo)))n Jump; Moo)))n Nrm,new
+gtr_pvpanama,amp,peavey_5150,Peavey 5150 head,Peavey 5150,PV Panama,new
+gtr_vitriol_clean,amp,invective,Peavey Invective 120 head,Invective Clean,PV Vitriol Clean,new
+gtr_vitriol_crunch,amp,invective,Peavey Invective 120 head,Invective Crunch,PV VitriolCrunch,new
+gtr_vitriol_lead,amp,invective,Peavey Invective 120 head,Invective Lead,PV Vitriol Lead,new
+gtr_placater_clean,amp,friedman_be100,Friedman BE-100 head,Friedman BE Cln,Placater Clean,new
+gtr_placater_dirty,amp,friedman_be100,Friedman BE-100 head,Friedman BE100,Placater Dirty,new
+gtr_revv_purple,amp,revv_gen120,Revv Generator 120 head,,Revv Gen Purple,new
+gtr_revv_red,amp,revv_gen120,Revv Generator 120 head,,Revv Gen Red,new
+gtr_solo100_clean,amp,soldano_slo,Soldano SLO-100 head,Soldano SLO Cln,Solo Lead Clean,new
+gtr_solo100_crunch,amp,soldano_slo,Soldano SLO-100 head,Soldano SLO Crn,Solo Lead Crunch,new
+gtr_solo100_od,amp,soldano_slo,Soldano SLO-100 head,Soldano SLO OD,Solo Lead OD,new
+gtr_souppro,amp,supro_s6616,Supro S6616 combo,Supro S6616,Soup Pro,new
+gtr_stoneage,amp,gibson_eh185,Gibson EH-185 combo,Gibson EH-185,Stone Age 185,new
+gtr_tweedblues,amp,fender_bassman_tweed,Fender Bassman 5F6-A tweed combo,Bassman Brt; Bassman Nrm,Tweed Blues Brt; Tweed Blues Nrm,new
+gtr_usdeluxe_brt,amp,fender_deluxe_reverb,Fender '65 Deluxe Reverb combo,Deluxe Rvb Vib,US Deluxe Vib,new
+gtr_usdeluxe_nrm,amp,fender_deluxe_reverb,Fender '65 Deluxe Reverb combo,Deluxe Rvb Nrm,US Deluxe Nrm,new
+gtr_usdouble_nrm,amp,fender_twin,Fender '65 Twin Reverb combo,Twin Reverb Nrm,US Double Nrm,new
+gtr_usdouble_vib,amp,fender_twin,Fender '65 Twin Reverb combo,Twin Reverb Vib,US Double Vib,new
+gtr_usprincess,amp,fender_princeton,Fender '65 Princeton Reverb combo,Princeton Reverb,US Princess,new
+gtr_ussmalltweed,amp,fender_champ,Fender Champ 5F1 tweed combo,Fender Champ,US Small Tweed,new
+gtr_ussuper_nrm,amp,fender_super_reverb,Fender '65 Super Reverb combo,Super Reverb Nrm,US Super Nrm,new
+gtr_ussuper_vib,amp,fender_super_reverb,Fender '65 Super Reverb combo,Super Reverb Vib,US Super Vib,new
+gtr_ventoux,amp,,,,Line 6 Ventoux,keep current
+gtr_voltagequeen,amp,vintage_queen,Dumble Overdrive Special-style head,Vintage Queen,Voltage Queen,new
+gtr_whowatt,amp,hiwatt_dr103,Hiwatt DR103 head,Hiwatt DR103,WhoWatt 100,new
+cabm_1x12_bluebell,cab,cab_vox_1x12_blue,Vox AC15 1x12 cab (Alnico Blue),1x12 AC15 Blue,1x12 Blue Bell,new
+cabm_1x12_caliext,cab,cab_mesa_1x12_ext,Mesa/Boogie 1x12 extension cab,1x12 Mesa Ext,1x12 Cali EXT,new
+cabm_1x12_caliiv,cab,cab_mesa_1x12_mk4,Mesa/Boogie Mark IV 1x12 cab,1x12 Mesa Mk IV,1x12 Cali IV,new
+cabm_1x12_epicenter,cab,cab_epifani_1x12,Epifani UL 1x12 bass cab,1x12 Epifani UL,1x12 Epicenter,new
+cabm_1x12_fullerton,cab,cab_fender_1x12_5c3,Fender 5C3 Deluxe 1x12 tweed cab,1x12 Fender 5C3,1x12 Fullerton,new
+cabm_1x12_grammatico,cab,cab_grammatico_1x12,Grammatico LaGrange 1x12 cab,1x12 LaGrange,1x12 Grammatico,new
+cabm_1x12_opencast,cab,cab_open_1x12_evm,open-back 1x12 cab (EVM12L),1x12 Open EVM12L,1x12 Open Cast,new
+cabm_1x12_opencream,cab,cab_open_1x12_g12m65,open-back 1x12 cab (Celestion G12M-65 Creamback),1x12 Open G12M65,1x12 Open Cream,new
+cabm_1x12_usdeluxe,cab,cab_fender_1x12_deluxe,Fender '65 Deluxe Reverb 1x12 cab,1x12 Deluxe Oxf,1x12 US Deluxe,new
+cabm_1x12_usprincess,cab,cab_fender_1x12_princeton,Fender Princeton 1x12 cab,1x10 Princeton,1x10 US Princess,new
+cabm_1x15_b15,cab,cab_ampeg_1x15,Ampeg B-15 1x15 cab,,1x15 Ampeg B-15,new
+cabm_1x8_smalltweed,cab,cab_fender_1x8_champ,Fender Champ 1x8 tweed cab,1x8 Fender Champ,1x8 Small Tweed,new
+cabm_2x12_bluebell,cab,cab_vox_2x12_blue,Vox AC30 2x12 cab (Alnico Blue),2x12 AC30 Blue,2x12 Blue Bell,new
+cabm_2x12_double,cab,cab_fender_2x12_twin,Fender Twin Reverb 2x12 cab,2x12 Twin C12N,2x12 Double C12N,new
+cabm_2x12_interstate,cab,cab_drz_2x12,Dr. Z 2x12 cab (V30),2x12 Dr Z V30,2x12 Interstate,new
+cabm_2x12_jazzrivet,cab,cab_roland_2x12_jc120,Roland JC-120 2x12 cab,2x12 JC-120,2x12 Jazz Rivet,new
+cabm_2x12_mailorder,cab,cab_silvertone_2x12,Silvertone 1484 2x12 cab,2x12 Silvertone,2x12 Mail C12Q,new
+cabm_2x12_mandarin,cab,cab_orange_2x12,Orange PPC212 2x12 cab,2x12 Orange V30,2x12 Mandarin 30,new
+cabm_2x12_matchg25,cab,cab_matchless_2x12,Matchless DC-30 2x12 cab,2x12 DC30 G12M25,2x12 Match G25,new
+cabm_2x12_matchh30,cab,cab_matchless_2x12,Matchless DC-30 2x12 cab,2x12 DC30 G12H30,2x12 Match H30,new
+cabm_2x12_silverbell,cab,cab_vox_2x12_silver,Vox AC30 2x12 cab (Alnico Silver),2x12 AC30 Silver,2x12 Silver Bell,new
+cabm_2x15_brute,cab,cab_mesa_2x15,Mesa/Boogie 2x15 Brute bass cab,2x15 Mesa EV,2x15 Brute,new
+cabm_2x15_dripman,cab,cab_fender_2x15_bassman,Fender Bassman 2x15 cab,2x15 Bassman,2x15 US Dripman,new
+cabm_4x10_ampegpro,cab,cab_ampeg_pr410,Ampeg PR-410HLF bass cab,4x10 PR-410HLF,4x10 Ampeg Pro,new
+cabm_4x10_garden,cab,cab_eden_d410,Eden D410XLT bass cab,4x10 Eden D410,4x10 Garden,new
+cabm_4x10_tweed,cab,cab_fender_4x10_bassman,Fender Bassman 4x10 tweed cab,4x10 Bassman,4x10 Tweed P10R,new
+cabm_4x10_ussuper,cab,cab_fender_4x10_super,Fender Super Reverb 4x10 cab,4x10 Super Rvb,4x10 US Super,new
+cabm_4x12_1960,cab,cab_marshall_1960,Marshall 1960A 4x12 cab,4x12 1960AT75,4x12 1960A T75,new
+cabm_4x12_blackback,cab,cab_park_4x12,Park 4x12 cab,4x12 Park H30,4x12 Blackback 30,new
+cabm_4x12_britv30,cab,cab_marshall_1960av,Marshall 1960AV 4x12 cab,4x12 1960AV V30,4x12 Brit V30,new
+cabm_4x12_caliv30,cab,cab_mesa_4x12,Mesa/Boogie Rectifier 4x12 cab,4x12 Mesa V30,4x12 Cali V30,new
+cabm_4x12_cartographer,cab,cab_carto_4x12,Ben Adrian Cartographer 4x12 cab,4x12 Carto C90; 4x12 Carto Guv,4x12 Cartog C90; 4x12 Cartog Guv,new
+cabm_4x12_gb20,cab,cab_marshall_basket,Marshall 4x12 basketweave cab (1968),4x12 Basket M20,4x12 Greenback 20,new
+cabm_4x12_gb25,cab,cab_marshall_basket,Marshall 4x12 basketweave cab (1968),4x12 Basket M25,4x12 Greenback 25,new
+cabm_4x12_gb30,cab,cab_marshall_basket,Marshall 4x12 basketweave cab (1968),4x12 Basket H30,4x12 Greenback 30,new
+cabm_4x12_moon,cab,cab_sunn_4x12,Sunn 4x12 cab,4x12 Sunn T75,4x12 MOO)))N T75,new
+cabm_4x12_mandarin,cab,cab_orange_4x12,Orange PPC412 4x12 cab,4x12 Orange EM,4x12 Mandarin EM,new
+cabm_4x12_sololead,cab,cab_soldano_4x12,Soldano 4x12 cab,4x12 Soldano,4x12 SoloLead EM,new
+cabm_4x12_ubert75,cab,cab_bogner_uberkab,Bogner Uberkab 4x12 cab,4x12 Uberkab T75,4x12 Uber T75,new
+cabm_4x12_uberv30,cab,cab_bogner_uberkab,Bogner Uberkab 4x12 cab,4x12 Uberkab V30,4x12 Uber V30,new
+cabm_4x12_whowatt,cab,cab_hiwatt_4x12,Hiwatt SE4123 4x12 cab (Fane),4x12 Hiwatt Fane,4x12 WhoWatt 100,new
+cabm_4x12_xxl,cab,cab_engl_4x12,ENGL XXL 4x12 cab,4x12 ENGL V30,4x12 XXL V30,new
+cabm_6x10_calipower,cab,cab_mesa_6x10,Mesa/Boogie 6x10 Power House bass cab,6x10 Mesa PwrHse,6x10 Cali Power,new
+cabm_8x10_svt,cab,cab_ampeg_810,Ampeg SVT-810AV 8x10 bass cab,8x10 SVT 810AV,8x10 SVT AV,new
+cabm_souppro,cab,cab_supro_1x6x9,Supro 1x6x9 cab,Supro 1x6x9,Soup Pro Ellipse,new
+cab_1x10_princess,cab,cab_fender_1x10_princeton,Fender Princeton 1x10 cab,1x10 Princeton,1x10 US Princess,new
+cab_1x12_bluebell,cab,cab_vox_1x12_blue,Vox AC15 1x12 cab (Alnico Blue),1x12 AC15 Blue,1x12 Blue Bell,new
+cab_1x12_caliext,cab,cab_mesa_1x12_ext,Mesa/Boogie 1x12 extension cab,1x12 Mesa Ext,1x12 Cali EXT,new
+cab_1x12_caliiv,cab,cab_mesa_1x12_mk4,Mesa/Boogie Mark IV 1x12 cab,1x12 Mesa Mk IV,1x12 Cali IV,new
+cab_1x12_celest,cab,cab_div13_1x12,Divided by 13 1x12 cab,1x12 Div13 H30,1x12 Celest 12H,new
+cab_1x12_delsol,cab,cab_sunn_1x18,Sunn Coliseum 1x18 cab,1x18 Sunn Colis,1x18 Del Sol,new
+cab_1x12_fieldcoil,cab,cab_gibson_1x12,Gibson EH-185 1x12 field-coil cab,1x12 Gibson 185,1x12 Field Coil,new
+cab_1x12_fullerton,cab,cab_fender_1x12_5c3,Fender 5C3 Deluxe 1x12 tweed cab,1x12 Fender 5C3,1x12 Fullerton,new
+cab_1x12_grammatico,cab,cab_grammatico_1x12,Grammatico LaGrange 1x12 cab,1x12 LaGrange,1x12 Grammatico,new
+cab_1x12_lead80,cab,cab_bogner_1x12,Bogner Shiva 1x12 cab,1x12 Shiva CL80,1x12 Lead 80,new
+cab_1x12_usdeluxe,cab,cab_fender_1x12_deluxe,Fender '65 Deluxe Reverb 1x12 cab,1x12 Deluxe Oxf,1x12 US Deluxe,new
+cab_1x12_usprincess,cab,cab_fender_1x12_princeton,Fender Princeton 1x12 cab,1x12 Princeton,1x12 US Princess,new
+cab_1x15_tuckngo,cab,cab_ampeg_1x15,Ampeg B-15 1x15 cab,,1x15 Ampeg B-15,new
+cab_1x18_delsol,cab,cab_sunn_1x18,Sunn Coliseum 1x18 cab,1x12 Sunn Colis,1x12 Del Sol,new
+cab_1x18_woodyblue,cab,cab_acoustic_1x18,Acoustic 360 1x18 cab,1x18 Acous 360,1x18 Woody Blue,new
+cab_1x6_ellipse,cab,cab_supro_1x6x9,Supro 1x6x9 cab,Supro 1x6x9,Soup Pro Ellipse,new
+cab_1x8_smalltweed,cab,cab_fender_1x8_champ,Fender Champ 1x8 tweed cab,1x8 Fender Champ,1x8 Small Tweed,new
+cab_2x12_bluebell,cab,cab_vox_2x12_blue,Vox AC30 2x12 cab (Alnico Blue),2x12 AC30 Blue,2x12 Blue Bell,new
+cab_2x12_double,cab,cab_fender_2x12_twin,Fender Twin Reverb 2x12 cab,2x12 Twin C12N,2x12 Double C12N,new
+cab_2x12_interstate,cab,cab_drz_2x12,Dr. Z 2x12 cab (V30),2x12 Dr Z V30,2x12 Interstate,new
+cab_2x12_jazzrivet,cab,cab_roland_2x12_jc120,Roland JC-120 2x12 cab,2x12 JC-120,2x12 Jazz Rivet,new
+cab_2x12_mailorder,cab,cab_silvertone_2x12,Silvertone 1484 2x12 cab,2x12 Silvertone,2x12 Mail C12Q,new
+cab_2x12_matchg25,cab,cab_matchless_2x12,Matchless DC-30 2x12 cab,2x12 DC30 G12M25,2x12 Match G25,new
+cab_2x12_matchh30,cab,cab_matchless_2x12,Matchless DC-30 2x12 cab,2x12 DC30 G12H30,2x12 Match H30,new
+cab_2x12_silverbell,cab,cab_vox_2x12_silver,Vox AC30 2x12 cab (Alnico Silver),2x12 AC30 Silver,2x12 Silver Bell,new
+cab_2x15_brute,cab,cab_mesa_2x15,Mesa/Boogie 2x15 Brute bass cab,2x15 Mesa EV,2x15 Brute,new
+cab_4x10_rhino,cab,cab_ampeg_svt_410,Ampeg SVT-410HLF bass cab,4x10 SVT 410HLF,4x10 Ampeg HLF,new
+cab_4x10_tweed,cab,cab_fender_4x10_bassman,Fender Bassman 4x10 tweed cab,4x10 Bassman,4x10 Tweed P10R,new
+cab_4x12_1960,cab,cab_marshall_1960,Marshall 1960A 4x12 cab,4x12 1960AT75,4x12 1960 T75,new
+cab_4x12_blackback,cab,cab_park_4x12,Park 4x12 cab,4x12 Park H30,4x12 Blackback 30,new
+cab_4x12_caliv30,cab,cab_mesa_4x12,Mesa/Boogie Rectifier 4x12 cab,4x12 Mesa V30,4x12 Cali V30,new
+cab_4x12_gb20,cab,cab_marshall_basket,Marshall 4x12 basketweave cab (1968),4x12 Basket M20,4x12 Greenback 20,new
+cab_4x12_gb25,cab,cab_marshall_basket,Marshall 4x12 basketweave cab (1968),4x12 Basket M25,4x12 Greenback 25,new
+cab_4x12_mandarin,cab,cab_orange_4x12,Orange PPC412 4x12 cab,4x12 Orange EM,4x12 Mandarin EM,new
+cab_4x12_sololead,cab,cab_soldano_4x12,Soldano 4x12 cab,4x12 Soldano,4x12 SoloLead EM,new
+cab_4x12_ubert75,cab,cab_bogner_uberkab,Bogner Uberkab 4x12 cab,4x12 Uberkab T75,4x12 Uber T75,new
+cab_4x12_uberv30,cab,cab_bogner_uberkab,Bogner Uberkab 4x12 cab,4x12 Uberkab V30,4x12 Uber V30,new
+cab_4x12_whowatt,cab,cab_hiwatt_4x12,Hiwatt SE4123 4x12 cab (Fane),4x12 Hiwatt Fane,4x12 WhoWatt 100,new
+cab_4x12_xxl,cab,cab_engl_4x12,ENGL XXL 4x12 cab,4x12 ENGL V30,4x12 XXL V30,new
+cab_6x10_calipower,cab,cab_mesa_6x10,Mesa/Boogie 6x10 Power House bass cab,6x10 Mesa PwrHse,6x10 Cali Power,new
+cab_8x10_svbeast,cab,cab_ampeg_810,Ampeg SVT-810AV 8x10 bass cab,8x10 Ampeg SVT,8x10 Ampeg SVT E,new
+delay_adt,delay,,,,ADT,keep current
+delay_adriatic,delay,boss_dm2,Boss DM-2 Delay,DM-2 Adrian Mod,Adriatic Delay,new
+delay_adriaticswell,delay,,,,Adriatic Swell,keep current
+delay_bucket,delay,boss_dm2,Boss DM-2 Delay,Boss DM-2 (new),Bucket Brigade,new
+delay_cosmos,delay,roland_re201,Roland RE-201 Space Echo,Space Echo RE201,Cosmos Echo,new
+delay_crisscross,delay,,,,Crisscross,keep current
+delay_doubletake,delay,,,,Double Take,keep current
+delay_dual,delay,,,,Dual Delay,keep current
+delay_ducked,delay,tc_2290,TC Electronic 2290 (rack),TC 2290 Ducked,Ducked Delay,new
+delay_elephant,delay,ehx_dmm,Electro-Harmonix Deluxe Memory Man,Dlx Memory Man,Elephant Man,new
+delay_euclidean,delay,,,,Euclidean Delay,keep current
+delay_glitch,delay,,,,Glitch Delay,keep current
+delay_harmony,delay,,,,Harmony Delay,keep current
+delay_heliosphere,delay,,,,Heliosphere,keep current
+delay_infinite,delay,,,,,keep current
+delay_modchorusecho,delay,,,,Mod/Chorus Echo,keep current
+delay_multipass,delay,,,,Multi Pass,keep current
+delay_multitap4,delay,,,,Multitap 4,keep current
+delay_multitap6,delay,,,,Multitap 6,keep current
+delay_pingpong,delay,,,,Ping Pong,keep current
+delay_pitchecho,delay,,,,Pitch Echo,keep current
+delay_polysustain,delay,,,,Poly Sustain,keep current
+delay_ratchet,delay,,,,Ratchet,keep current
+delay_reverse,delay,,,,Reverse Delay,keep current
+delay_simple,delay,,,,Simple Delay,keep current
+delay_sweepecho,delay,,,,Sweep Echo,keep current
+delay_tesselator,delay,,,,Tesselator,keep current
+delay_transistortape,delay,echoplex_ep3,Maestro Echoplex EP-3,Echoplex EP-3 SS,Transistor Tape,new
+delay_vintage,delay,,,,Vintage Digital,keep current
+delay_vintageswell,delay,,,,Vintage Swell,keep current
+dist_alpacarouge,distortion,red_llama,Way Huge Red Llama,Red Llama Mod,Alpaca Rouge,new
+dist_scrambler,distortion,,,,Ampeg Scrambler,keep current
+dist_arbitrator,distortion,arbiter_fuzzface,Arbiter Fuzz Face,Arbiter FuzzFace,Arbitrator Fuzz,new
+dist_ballistic,distortion,euthymia_icbm,Euthymia ICBM fuzz,Euthymia ICBM,Ballistic Fuzz,new
+dist_bighorn,distortion,ehx_rams_head,Electro-Harmonix Big Muff Pi (Ram's Head),Rams Head Muff,Bighorn Fuzz,new
+dist_bitcrusher,distortion,,,,Bitcrusher,keep current
+dist_clawthorn,distortion,dod_battering_ram,Wounded Paw Battering Ram,Battering Ram,Clawthorn Drive,new
+dist_compulsive,distortion,fulltone_ocd,Fulltone OCD,Fulltone OCD,Compulsive Drive,new
+dist_darkdove,distortion,sovtek_big_muff,Sovtek Big Muff Pi (Russian),Russian Big Muff,Dark Dove Fuzz,new
+dist_deezone_mod,distortion,boss_ds1,Boss DS-1 Distortion,Boss DS-1 Keeley,Deez One Mod,new
+dist_deezone_vintage,distortion,boss_ds1,Boss DS-1 Distortion,Boss DS-1 MIJ,Deez One Vintage,new
+dist_deranged,distortion,dallas_rangemaster,Dallas Rangemaster Treble Booster,Rangemaster,Deranged Master,new
+dist_dhyana,distortion,hermida_zendrive,Hermida Zendrive,Hermida Zendrive,Dhyana Drive,new
+dist_hedgehog,distortion,maxon_sd9,Maxon SD-9 Sonic Distortion,Maxon SD9,Hedgehog D9,new
+dist_heirapparent,distortion,analogman_pot,Analogman Prince of Tone,Prince of Tone,Heir Apparent,new
+dist_horizon,distortion,horizon_precision,Horizon Devices Precision Drive,Horizon Precis,Horizon Drive,new
+dist_industrial,distortion,zvex_fuzz_factory,Z.Vex Fuzz Factory,Fuzz Factory,Industrial Fuzz,new
+dist_kwb,distortion,benadrian_kwb,Ben Adrian KWB,Benadrian KWB,KWB,new
+dist_kinkyboost,distortion,xotic_ep,Xotic EP Booster,Xotic EP Booster,Kinky Boost,new
+dist_legendary,distortion,carvin_vld1,Carvin VLD1 Legacy Drive,Carvin VLD1,Legendary Drive,new
+dist_megaphone,distortion,,,,Megaphone,keep current
+dist_minotaur,distortion,klon_centaur,Klon Centaur,Klon Centaur,Minotaur,new
+dist_obsidian,distortion,darkglass_b7k,Darkglass Microtubes B7K,Darkglass B7K,Obsidian 7000,new
+dist_pillars,distortion,eqd_plumes,EarthQuaker Devices Plumes,EQD Plumes,Pillars,new
+dist_pocketfuzz,distortion,jordan_boss_tone,Jordan Boss Tone,Jordan Boss Tone,Pocket Fuzz,new
+dist_prize,distortion,nobels_odr1,Nobels ODR-1,Nobels ODR-1,Prize Drive,new
+dist_ratatouille,distortion,proco_rat_new,Pro Co RAT 2,ProCo RAT (new),Ratatouille Dist,new
+dist_regalbassdi,distortion,noble_bass_di,Noble Preamp/DI (bass),Noble Bass DI,Regal Bass DI,new
+dist_scream808,distortion,ibanez_ts808,Ibanez TS808 Tube Screamer,Ibanez TS808,Scream 808,new
+dist_stupor,distortion,boss_sd1,Boss SD-1 Super OverDrive,Boss SD-1 OD,Stupor OD,new
+dist_swedish,distortion,boss_hm2,Boss HM-2 Heavy Metal,Boss HM-2,Swedish Chainsaw,new
+dist_teemah,distortion,paul_c_timmy,Paul Cochrane Timmy,Timmy OD,Teemah!,new
+dist_thrifter,distortion,,,,Thrifter Fuzz,keep current
+dist_tonesovereign,distortion,analogman_kot,Analogman King of Tone,King of Tone,Tone Sovereign,new
+dist_topsecret,distortion,dod_250,DOD Overdrive Preamp 250,DOD OD-250,Top Secret OD,new
+dist_triangle,distortion,ehx_muff_triangle,Electro-Harmonix Big Muff Pi (Triangle),Big Muff Triangl,Triangle Fuzz,new
+dist_tycotavia,distortion,tycobrahe_octavia,Tycobrahe Octavia,Octavia (new),Tycoctavia Fuzz,new
+dist_valvedriver,distortion,chandler_tube_driver,Chandler Tube Driver,TubeDriver (new),Valve Driver,new
+dist_vermin,distortion,proco_rat_old,Pro Co RAT (1980s),ProCo RAT (old),Vermin Dist,new
+dist_vital,distortion,eqd_life,EarthQuaker Devices Life Pedal,EQD Life Boost; EQD Life Dist,Vital Boost; Vital Dist,new
+dist_wringer,distortion,boss_fz2,Boss FZ-2 Hyper Fuzz,Boss FZ-2 Mod,Wringer Fuzz,new
+dist_xenomorph,distortion,hb_antagonizer,Subdecay Harmonic Antagonizer,Harm Antagonizr,Xenomorph Fuzz,new
+dist_zeroamp,distortion,tech21_bass_sansamp,Tech 21 SansAmp Bass Driver DI,SansAmp Bass DI,ZeroAmp Bass DI,new
+dyn_3band,dynamics,,,,3-Band Comp,keep current
+dyn_optocomp,dynamics,ampeg_opto_comp,Ampeg Opto Comp,Ampeg Octo Comp,Ampeg Opto Comp,new
+dyn_autoswell,dynamics,,,,Autoswell,keep current
+dyn_deluxecomp,dynamics,,,,Deluxe Comp,keep current
+dyn_feedbacker,dynamics,,,,Feedbacker,keep current
+dyn_hardgate,dynamics,,,,Hard Gate,keep current
+dyn_horizongate,dynamics,,,,Horizon Gate,keep current
+dyn_kinkycomp,dynamics,xotic_sp,Xotic SP Compressor,Xotic SP Comp,Kinky Comp,new
+dyn_lastudio,dynamics,teletronix_la2a,Teletronix LA-2A (rack),LA-2A (new),LA Studio Comp,new
+dyn_noisegate,dynamics,,,,Noise Gate,keep current
+dyn_redsqueeze,dynamics,mxr_dyna_comp,MXR Dyna Comp,Dyna Comp (new),Red Squeeze,new
+dyn_rochester,dynamics,ashly_clx52,Ashly CLX-52 (rack),Ashly CLX-52,Rochester Comp,new
+other_cone,other,,,,Transient Shaper,keep current
+eq_acousticsim,eq,,,,Acoustic Sim,keep current
+eq_caliq,eq,mesa_mk4_eq,Mesa/Boogie Mark IV graphic EQ,Mesa Mk IV EQ,Cali Q Graphic,new
+eq_graphic,eq,mxr_10band,MXR 10-Band Graphic EQ,MXR 10-Band EQ,10 Band Graphic,new
+eq_hilocut,eq,,,,Low and High Cut,keep current
+eq_shelf,eq,,,,Low/High Shelf,keep current
+eq_parametric,eq,,,,Parametric,keep current
+eq_simple,eq,,,,Simple EQ,keep current
+eq_tilt,eq,,,,Tilt,keep current
+filter_asheville,filter,moog_murf,Moog MF-105 MuRF,Moog MuRF,Asheville Pattrn,new
+filter_autofilter,filter,,,,Autofilter,keep current
+filter_mutant,filter,mutron_iii,Musitronics Mu-Tron III,Mu-Tron III,Mutant Filter,new
+filter_mystery,filter,korg_a3,Korg A3 (rack),Korg A3,Mystery Filter,new
+ir_1024,ir,,,,IR 1024,keep current
+ir_2048,ir,,,,IR 2048,keep current
+ir_dual,ir,,,,IR 1024,keep current
+route_join,routing,,,,Mixer,keep current
+mod_122rotary,modulation,leslie_122,Leslie 122 rotary speaker,Leslie 122,122 Rotary,new
+mod_145rotary,modulation,leslie_145,Leslie 145 rotary speaker,Leslie 145 (new),145 Rotary,new
+mod_4voice,modulation,,,,4-Voice Chorus,keep current
+mod_60sbiastrem,modulation,vox_ac15_trem,Vox AC15 (tremolo),AC15 Trem (new),60s Bias Trem,new
+mod_70schorus,modulation,boss_ce1,Boss CE-1 Chorus Ensemble,Boss CE-1 (new),70s Chorus,new
+mod_amringmod,modulation,,,,AM Ring Mod,keep current
+mod_liquifier,modulation,,,,Ampeg Liquifier,keep current
+mod_bubblevibrato,modulation,boss_vb2,Boss VB-2 Vibrato,Boss VB-2,Bubble Vibrato,new
+mod_chorus,modulation,,,,Chorus,keep current
+mod_courtesan,modulation,ehx_dlx_em,Electro-Harmonix Deluxe Electric Mistress,EHX Deluxe EM,Courtesan Flange,new
+mod_deluxephaser,modulation,,,,Deluxe Phaser,keep current
+mod_dynamix,modulation,,,,Dynamix Flanger,keep current
+mod_flexovibe,modulation,,,,FlexoVibe,keep current
+mod_grayflanger,modulation,mxr_117_flanger,MXR M117 Flanger,MXR 117 Flngr,Gray Flanger,new
+mod_harmonicflanger,modulation,ada_flanger,A/DA Flanger,A/DA Harmonic,Harmonic Flanger,new
+mod_harmonictrem,modulation,,,,Harmonic Tremolo,keep current
+mod_opticaltrem,modulation,fender_opto_trem,Fender amp (optical tremolo),Fender Opto Trem,Optical Trem,new
+mod_patterntrem,modulation,goatkeeper,Goatkeeper tremolo,Goatkeeper Chop,Bleat Chop Trem,new
+mod_pebble,modulation,ehx_small_stone,Electro-Harmonix Small Stone,EHX Small Stone,Pebble Phaser,new
+mod_pitchringmod,modulation,,,,Pitch Ring Mod,keep current
+mod_plastichorus,modulation,arion_sch_z,Arion SCH-Z Stereo Chorus,Arion SCH-Z Mod,PlastiChorus,new
+mod_polychorus,modulation,,,,Poly Detune,keep current
+mod_retroreel,modulation,,,,Retro Reel,keep current
+mod_scriptphase,modulation,mxr_phase90_script,MXR Phase 90 (script logo),Phase 90 Script,Script Mod Phase,new
+mod_tremolo,modulation,boss_pn2,Boss PN-2 Tremolo/Pan,Boss PN-2 Trem,Tremolo; Tremolo/Autopan,new
+mod_trinity,modulation,tri_stereo_chorus,Dytronics Tri-Stereo Chorus (rack),TriStereo (new),Trinity Chorus,new
+mod_triplerotary,modulation,yamaha_ra200,Yamaha RA-200 rotary speaker,Yamaha RA-200,Triple Rotary,new
+mod_ubiquitousvibe,modulation,shinei_univibe,Shin-ei Uni-Vibe,Uni-Vibe,Ubiquitous Vibe,new
+mod_viberotary,modulation,fender_vibratone,Fender Vibratone rotary cab,Vibratone (new),Vibe Rotary,new
+route_none,routing,,,,(empty block),keep current
+pitch_12string,pitch,,,,12-String,keep current
+pitch_3note,pitch,,,,3 Note Generator,keep current
+pitch_3osc,pitch,,,,3 OSC Synth,keep current
+pitch_4osc,pitch,,,,4 OSC Generator,keep current
+pitch_dualpitch,pitch,,,,Dual Pitch,keep current
+pitch_oc2,pitch,boss_oc2,Boss OC-2 Octave,Boss OC-2,Boctaver,new
+pitch_wham,pitch,digitech_whammy,DigiTech Whammy WH-1,Digitech Whammy,Pitch Wham,new
+pitch_polywham,pitch,,,,Poly Bass Wham; Poly Wham,keep current
+pitch_polycapo,pitch,,,,Poly Capo,keep current
+pitch_polypitch,pitch,,,,Poly Pitch,keep current
+pitch_simple,pitch,,,,Simple Pitch,keep current
+pitch_twinharmony,pitch,eventide_h3000,Eventide H3000 (rack),H3000 Twin,Twin Harmony,new
+rev_doubletank,reverb,,,,Double Tank,keep current
+rev_dynambience,reverb,,,,Dynamic Ambience,keep current
+rev_dynbloom,reverb,,,,Dynamic Bloom,keep current
+rev_dynhall,reverb,,,,Dynamic Hall,keep current
+rev_dynplate,reverb,,,,Dynamic Plate,keep current
+rev_dynroom,reverb,,,,Dynamic Room,keep current
+rev_ganymede,reverb,,,,Ganymede,keep current
+rev_glitz,reverb,,,,Glitz,keep current
+rev_hotsprings,reverb,,,,Hot Springs,keep current
+rev_nonlinear,reverb,,,,Nonlinear,keep current
+rev_plateaux,reverb,,,,Plateaux,keep current
+rev_searchlights,reverb,,,,Searchlights,keep current
+rev_shimmer,reverb,,,,Shimmer,keep current
+route_split,routing,,,,Split A/B; Split Crossover; Split Dynamic; Split Y,keep current
+wah_chrome,wah,vox_v847,Vox V847 wah,Vox V847,Chrome,new
+wah_chromecustom,wah,vox_v847,Vox V847 wah,Vox V847 Mod,Chrome Custom,new
+wah_colorful,wah,colorsound_wah,Colorsound wah,Colorsound Wah,Colorful,new
+wah_conductor,wah,boomerang_wah,Boomerang wah,Boomerang,Conductor,new
+wah_fassel,wah,dunlop_crybaby_super,Dunlop Cry Baby Super wah,Cry Baby Super,Fassel,new
+wah_teardrop310,wah,dunlop_crybaby_gcb95,Dunlop Cry Baby GCB95 wah,Cry Baby 310,Teardrop 310,new
+wah_teardropbass,wah,,,,Teardrop Bass Q,keep current
+wah_throaty,wah,rmc_real_mccoy,RMC Real McCoy 1 wah,RMC Real McCoy 1,Throaty,new
+wah_uk846,wah,vox_v846,Vox V846 wah,Vox V846,UK Wah 846,new
+wah_vetta,wah,,,,Vetta Wah,keep current
+wah_weeper,wah,arbiter_crybaby,Thomas Organ Cry Baby (1960s),Arbiter Cry Baby,Weeper,new
+m_delay,legacy,,,Binson EchoRec; Boss DM-2; Echoplex EP-1; Echoplex EP-3; Memory Man Mod; Space Echo RE101; TC 2290 Dynamic,Analog Echo; Analog w/Mod; Auto-Volume Echo; Bubble Echo; Dig w/Mod; Digital; Dynamic; Echo Platter; Lo Res; Multi-Head; Phaze Eko; Ping Pong; Reverse; Stereo; Sweep Echo; Tape Echo; Tube Echo,keep current
+m_distortion,legacy,,,Bass Brassmaster; Big Muff Pi; Boss MT-2; Boss Metal Zone; Colorsound OD; Colorsound ODmod; DOD 250 Preamp; Fuzz Face; Maestro FZ-1; Octavia; PAiA Roctave; ProCo RAT; Roland Jet Phasr; Tube Driver; Tube Screamer; Vox Tone Bender,Bronze Master; Buzz Saw; Classic Dist; Colordrive; Facial Fuzz; Fuzz Pi; Heavy Dist; Jet Fuzz; Jumbo Fuzz; Killer Z; L6 Distortion; L6 Drive; Octave Fuzz; Overdrive; Screamer; Sub Oct Fuzz; Tube Drive,keep current
+m_dynamics,legacy,,,Boss CS-1; Boss CS-1 Treble; MXR Dyna Comp; MXR Micro Amp; Teletronix LA-2A,Blue Comp; Blue Comp Treb; Boost Comp; Red Comp; Tube Comp; Vetta Comp; Vetta Juice,keep current
+m_filter,legacy,,,Anderton AntiWah; EBS OctaBass; Electrix FiltFac; H3000 Smart; Korg X911; Mu-Tron 3 (new); Mu-Tron III Down; Mu-Tron III Up; Oberheim S&H; Roland GR700; Z Vex Seek Wah,Analog Synth; Attack Synth; Bass Octaver; Buzz Wave; Comet Trails; Double Bass; Growler; Obi Wah; Octi Synth; Q Filter; Rez Synth; Saturn 5 RingMod; Seeker; Seismik Synth; Slow Filter; Smart Harmony; Spin Cycle; String Theory; Synth FX; Synth Harmony; Synth Lead; Synth O Matic; Synth String; Throbber; Tron Down; Tron Up; V Tron; Voice Box,keep current
+m_modulation,legacy,,,A/DA Flanger; A/DA Flanger new; Boss CE-1; Boss VB-2 (new); Deluxe Opto Trem; Dimension D; Fender Vibratone; Flying Pan; Goatkeeper; Leslie 145; MXR Flanger; MXR Flngr (new); MXR Phase 90; MXR Phase 90 new; Mu-Tron Bi-Phase; Tri-Stereo Chor; Uni-Vibe (new); Vox AC15 Trem,80A Flanger; AC Flanger; Analog Chorus; Analog Flanger; Barberpole; Bias Tremolo; Dimension; Dual Phaser; Frequency Shift; Jet Flanger; Opto Tremolo; Panned Phaser; Panner; Pattern Tremolo; Phaser; Pitch Vibrato; Random S&H; Ring Modulator; Rotary Drum; Rotary Drum/Horn; Script Phase; Sweeper; Tape Eater; Tri Chorus; U-Vibe; Warble Matic,keep current
+m_rev_63spring,legacy,,,,,keep current
+m_rev_cave,legacy,,,,,keep current
+m_rev_chamber,legacy,,,,,keep current
+m_rev_ducking,legacy,,,,,keep current
+m_rev_echo,legacy,,,,,keep current
+m_rev_hall,legacy,,,,,keep current
+m_rev_octo,legacy,,,,,keep current
+m_rev_particle,legacy,,,,,keep current
+m_rev_plate,legacy,,,,,keep current
+m_rev_room,legacy,,,,,keep current
+m_rev_spring,legacy,,,,,keep current
+m_rev_tile,legacy,,,,,keep current
+m_reverb,legacy,,,,'63 Spring; Cave; Chamber; Ducking; Echo; Hall; Octo; Particle Verb; Plate; Room; Spring; Tile,keep current
+looper_main,looper,,,,6 Switch Looper,keep current
+looper_oompa,looper,,,,1 Switch Looper,keep current
+looper_shuffling,looper,,,,Shuffling Looper,keep current
+pre_dividedduo,preamp,div13_jrt,Divided by 13 JRT 9/15 head,Div13 JRT 9/15,Divided Duo,new
+pre_souppro,preamp,supro_s6616,Supro S6616 combo,Supro S6616,Soup Pro,new
+pre_stoneage,preamp,gibson_eh185,Gibson EH-185 combo,Gibson EH-185,Stone Age 185,new
+pre_studiomic,preamp,requisite_y7,Requisite Y7 mic preamp (rack),Requisite Y7,Studio Tube Pre,new
+pre_usdeluxe_nrm,preamp,fender_deluxe_reverb,Fender '65 Deluxe Reverb combo,Deluxe Rvb Nrm,US Deluxe Nrm,new
+pre_usdeluxe_vib,preamp,fender_deluxe_reverb,Fender '65 Deluxe Reverb combo,Deluxe Rvb Vib,US Deluxe Vib,new
+pre_usdouble_nrm,preamp,fender_twin,Fender '65 Twin Reverb combo,Twin Reverb Nrm,US Double Nrm,new
+pre_usdouble_vib,preamp,fender_twin,Fender '65 Twin Reverb combo,Twin Reverb Vib,US Double Vib,new
+pre_ussmalltweed,preamp,fender_champ,Fender Champ 5F1 tweed combo,Fender Champ,US Small Tweed,new
+pre_whowatt,preamp,hiwatt_dr103,Hiwatt DR103 head,Hiwatt DR103,WhoWatt 100,new
+sr_fxloop12,send/return,,,,FX Loop 1/2,keep current
+sr_fxloop1,send/return,,,,FX Loop 1,keep current
+sr_fxloop2,send/return,,,,FX Loop 2,keep current
+sr_fxloop34,send/return,,,,FX Loop 3/4,keep current
+sr_fxloop3,send/return,,,,FX Loop 3,keep current
+sr_fxloop4,send/return,,,,FX Loop 4,keep current
+sr_return12,send/return,,,,Return 1/2,keep current
+sr_return1,send/return,,,,Return 1,keep current
+sr_return2,send/return,,,,Return 2,keep current
+sr_return34,send/return,,,,Return 3/4,keep current
+sr_return3,send/return,,,,Return 3,keep current
+sr_return4,send/return,,,,Return 4,keep current
+sr_send12,send/return,,,,Send 1/2,keep current
+sr_send1,send/return,,,,Send 1,keep current
+sr_send2,send/return,,,,Send 2,keep current
+sr_send34,send/return,,,,Send 3/4,keep current
+sr_send3,send/return,,,,Send 3,keep current
+sr_send4,send/return,,,,Send 4,keep current
+vol_gain,volume,,,,Gain,keep current
+vol_pan,volume,,,,Pan,keep current
+vol_stereoimager,volume,,,,Stereo Imager,keep current
+vol_stereowidth,volume,,,,Stereo Width,keep current
+vol_volumepedal,volume,,,,Volume,keep current
+other_dt,other,,,,DT 25/50,keep current
+io_native,io,,,,,keep current
+io_input_p33,io,,,,Input,keep current
+io_input,io,,,,Input,keep current
+io_output_f15,io,,,,Output,keep current
+io_output_native,io,,,,,keep current
+io_output,io,,,,Output,keep current
+other_powercab,other,,,,Powercab,keep current
+other_variax,other,,,,Variax,keep current
